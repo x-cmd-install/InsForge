@@ -14,15 +14,15 @@ x install InsForge
 
 ## Code insight
 
-Total: **226,305** lines of code across **1142** files in the top 5 languages.
+Total: **226,642** lines of code across **1146** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 118,506 | 10,733 | 15,313 | 720 |
+| TypeScript | 118,823 | 10,775 | 15,380 | 724 |
 | Tsx | 50,463 | 1,548 | 4,398 | 335 |
 | Json | 28,566 | 0 | 0 | 24 |
-| Yaml | 16,748 | 408 | 636 | 28 |
-| Sh | 4,945 | 943 | 1,052 | 35 |
+| Yaml | 16,771 | 408 | 636 | 28 |
+| Sh | 4,942 | 943 | 1,052 | 35 |
 
 ## Source
 
@@ -33,26 +33,26 @@ Total: **226,305** lines of code across **1142** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.3.5` (2026-10-23)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 13,380 · **Forks**: 1,259 · **Open issues**: 513 · **Contributors**: 118
+- **Stars**: 13,379 · **Forks**: 1,259 · **Open issues**: 513 · **Contributors**: 118
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 1233 · **Open PRs**: 152 · **Closed issues**: 378 · **Open issues**: 135 · **Commits**: 5608
+- **Releases**: 61 · **Merged PRs**: 1237 · **Open PRs**: 150 · **Closed issues**: 380 · **Open issues**: 133 · **Commits**: 5612
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 4 | 9 | 0 | 5 | 4 |
-| last60d | 2026-10-10 | 2 | 23 | 41 | 1 | 43 | 20 |
-| 90d | 2026-09-10 | 3 | 36 | 63 | 2 | 58 | 53 |
-| last180d | 2026-06-12 | 14 | 299 | 131 | 82 | 111 | 829 |
-| 360d | 2025-12-14 | 48 | 781 | 152 | 257 | 135 | 2696 |
-| last720d | 2024-12-19 | 61 | 1233 | 152 | 378 | 135 | 5608 |
+| 30d | 2026-11-10 | 0 | 8 | 7 | 0 | 5 | 8 |
+| last60d | 2026-10-11 | 2 | 26 | 36 | 3 | 40 | 24 |
+| 90d | 2026-09-11 | 3 | 39 | 60 | 4 | 55 | 57 |
+| last180d | 2026-06-13 | 14 | 301 | 129 | 83 | 109 | 833 |
+| 360d | 2025-12-15 | 48 | 784 | 150 | 259 | 133 | 2700 |
+| last720d | 2024-12-20 | 61 | 1237 | 150 | 380 | 133 | 5612 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for InsForge lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:40:28Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:45:59Z._

@@ -37,22 +37,22 @@ Total: **226,642** lines of code across **1146** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,388 · **Forks**: 1,262 · **Open issues**: 510 · **Contributors**: 118
+- **Stars**: 13,392 · **Forks**: 1,261 · **Open issues**: 509 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 1237 · **Open PRs**: 148 · **Closed issues**: 377 · **Open issues**: 133 · **Commits**: 5612
+- **Releases**: 61 · **Merged PRs**: 1236 · **Open PRs**: 148 · **Closed issues**: 376 · **Open issues**: 133 · **Commits**: 5612
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 8 | 5 | 0 | 3 | 0 |
-| last60d | 2026-10-15 | 1 | 24 | 35 | 3 | 40 | 0 |
-| 90d | 2026-09-15 | 3 | 38 | 56 | 4 | 55 | 0 |
-| last180d | 2026-06-17 | 14 | 284 | 127 | 74 | 107 | 0 |
-| 360d | 2025-12-19 | 48 | 775 | 148 | 256 | 133 | 0 |
-| last720d | 2024-12-24 | 61 | 1237 | 148 | 377 | 133 | 5612 |
+| 30d | 2026-11-15 | 0 | 8 | 5 | 0 | 2 | 6 |
+| last60d | 2026-10-16 | 1 | 24 | 35 | 3 | 39 | 23 |
+| 90d | 2026-09-16 | 3 | 37 | 55 | 3 | 55 | 56 |
+| last180d | 2026-06-18 | 13 | 280 | 124 | 71 | 105 | 754 |
+| 360d | 2025-12-20 | 47 | 774 | 148 | 255 | 133 | 2669 |
+| last720d | 2024-12-25 | 61 | 1236 | 148 | 376 | 133 | 5612 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for InsForge lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:35:20Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:38:43Z._
